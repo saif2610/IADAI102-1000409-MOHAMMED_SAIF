@@ -5,7 +5,7 @@
 
 **FootLens Analytics** is an interactive football analytics dashboard developed using Python and Streamlit. It analyses player injury records, recovery duration, player performance, and team-level trends through interactive charts and visualisations.
 
-## Storyboard Link [(https://github.com/saif2610/1000409_saif_football)]
+## Storyboard Link [(https://docs.google.com/presentation/d/11RMQocW97UaggSvMJ7Kd7iDIrJqvYejs/edit?usp=sharing&ouid=116523670228884690082&rtpof=true&sd=true)]
 
 The main goal of this project is to transform football data into meaningful insights that can help users explore injury patterns and understand their possible relationship with player and team performance.
 
