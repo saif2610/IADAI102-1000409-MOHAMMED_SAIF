@@ -7,6 +7,8 @@
 
 The main goal of this project is to transform football data into meaningful insights that can help users explore injury patterns and understand their possible relationship with player and team performance.
 
+## Streamlit Link [(https://1000409saiffootball-yrpacygrkb4ngmb9mk9kz9.streamlit.app/ )]
+
 ## ✨ Features
 
 - 📊 **Executive Dashboard:** Displays key metrics and an overview of the available football data.
